@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveHub Motors | Contact Us</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- HEADER (Premium + Dark Mode Ready) -->
+<header class="shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-custom py-3">
+    <div class="container-fluid">
+
+      <!-- Brand -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo.jpg" class="logo me-3" alt="DriveHub Logo">
+        <div class="header-text d-flex flex-column">
+          <span class="fw-bold fs-5">DriveHub Motors</span>
+          <p class="subheading mb-0">We Ensure The Best Customer Experience.</p>
+        </div>
+      </a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" 
+        aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links + Dark Toggle -->
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cars.html">Cars</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        </ul>
+
+        <!-- Dark Mode Toggle -->
+        <button id="darkToggle" class="btn btn-sm ms-3">🌙</button>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="container text-center my-5">
+  <h2>Contact DriveHub Motors</h2>
+  <p class="text-muted">Reach out for inquiries, rentals, or purchases.</p>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8">
+
+      <form id="contactForm" class="contact-form p-4 shadow rounded bg-white">
+
+        <!-- Name -->
+        <div class="input-group mb-3">
+          <span class="input-icon"><i class="fas fa-user"></i></span>
+          <div class="form-floating w-100">
+            <input type="text" class="form-control" name="name" id="name" placeholder="Name" required>
+            <label for="name">Full Name</label>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="input-group mb-3">
+          <span class="input-icon"><i class="fas fa-envelope"></i></span>
+          <div class="form-floating w-100">
+            <input type="email" class="form-control" name="email" id="email" placeholder="Email" required>
+            <label for="email">Email@gmail.com</label>
+          </div>
+        </div>
+
+        <!-- Location -->
+        <div class="input-group mb-3">
+          <span class="input-icon"><i class="fas fa-location-dot"></i></span>
+          <div class="form-floating w-100">
+            <input type="text" class="form-control" name="location" id="location" placeholder="Location">
+            <label for="location">Your Location</label>
+          </div>
+        </div>
+
+        <!-- Options -->
+        <div class="mb-3">
+          <label class="fw-bold">Interested In:</label><br>
+          <input type="checkbox" name="rent" value="Rent"> Rent
+          <input type="checkbox" name="buy" value="Buy" class="ms-3"> Buy
+        </div>
+
+        <!-- Message -->
+        <div class="input-group mb-3">
+          <span class="input-icon"><i class="fas fa-comment"></i></span>
+          <div class="form-floating w-100">
+            <textarea class="form-control" name="message" id="message" placeholder="Message" required></textarea>
+            <label for="message">Message</label>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <button type="submit" id="button" class="btn btn-primary w-100">
+          <span id="btnText">Send Message</span>
+        </button>
+
+        <!-- Feedback -->
+        <div id="formFeedback" class="toast-feedback"></div>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white pt-4 pb-2">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5>DriveHub Motors</h5>
+        <p>We ensure the best experience in car rentals and purchases.</p>
+        <p>Email: ayebareramadhansalim@gmail.com<br>Phone: +256740655761</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-white" href="cars.html">Cars</a></li>
+          <li><a class="text-white" href="about.html">About</a></li>
+          <li><a class="text-white" href="services.html">Services</a></li>
+          <li><a class="text-white" href="contactus.html">Contact</a></li>
+          <li><a class="text-white" href="testimonials.html">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Follow Us</h5>
+        <p>
+          <a href="https://wa.me/256740655761" class="text-white me-2"><i class="fab fa-whatsapp fa-lg"></i></a>
+          <a href="https://www.instagram.com/iam_ramadhansalim/" class="text-white me-2"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="https://www.linkedin.com/in/ayebare-ramadhan-salim/" class="text-white me-2"><i class="fab fa-linkedin fa-lg"></i></a>
+          <a href="https://twitter.com/RamadhanAy38914" class="text-white"><i class="fab fa-x fa-lg"></i></a>
+        </p>
+      </div>
+    </div>
+    <p class="text-center mt-3 mb-0">Designed by Group Two Members.</p>
+    <p class="text-center mt-3 mb-0">&copy; 2026 DriveHub Motors. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script> emailjs.init('bp03nv3KSZ_KvK6uu');
+</script>
+<!-- Bootstrap JS Bundle (with Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>

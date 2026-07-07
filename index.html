@@ -1,0 +1,301 @@
+<!DOCTYPE html>   
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DriveHub Motors</title>  
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-custom py-3">
+    <div class="container-fluid">
+
+      <!-- Brand -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="logo.jpg" class="logo me-3" alt="DriveHub Logo">
+        <div class="header-text d-flex flex-column">
+          <span class="fw-bold fs-5">DriveHub Motors</span>
+          <p class="subheading mb-0">We Ensure The Best Customer Experience.</p>
+        </div>
+      </a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" 
+        aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links + Dark Toggle -->
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="cars.html">Cars</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contactus.html">Contact</a></li>   
+          <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        </ul>
+        <button id="darkToggle" class="btn btn-sm ms-3">🌙</button>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<!-- SWIPER -->
+<section class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <!-- Slide 1 -->
+    <div class="swiper-slide">
+      <div class="slide-wrapper d-flex align-items-center justify-content-between px-5">
+        <div class="slide-content">
+          <h2>LAND CRUISER</h2>
+          <p>Experience unmatched power and comfort with the Land Cruiser 4x4 SUV — perfect for safari adventures, rough terrains, or long-distance travel. Accommodates up to 8 passengers with luxury seating and top-tier safety features.</p>
+          <p><strong>Rental Price:</strong> UGX 500,000/day</p>
+          <p><strong>Purchase Price:</strong> UGX 180,000,000</p>
+          <a href="contactus.html" class="btn btn-primary mt-3">Send Inquiry</a>
+        </div>
+        <div class="slide-image-wrapper position-relative">
+          <div class="img-blur"><img src="landcruiser.png" alt="Land Cruiser"></div>
+          <img src="landcruiser.png" alt="Land Cruiser">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="swiper-slide">
+      <div class="slide-wrapper d-flex align-items-center justify-content-between px-5">
+        <div class="slide-content">
+          <h2>HOWO TRUCK</h2>
+          <p>Powerful Howo trucks designed for transporting goods, construction materials, and heavy-duty deliveries. Maximum performance with minimal downtime for your business.</p>
+          <p><strong>Rental Price:</strong> UGX 450,000/day</p>
+          <p><strong>Purchase Price:</strong> UGX 150,000,000</p>
+          <a href="contactus.html" class="btn btn-primary mt-3">Send Inquiry</a>
+        </div>
+        <div class="slide-image-wrapper position-relative">
+          <div class="img-blur"><img src="howo-truck.jpg" alt="Howo Truck"></div>
+          <img src="howo-truck.jpg" alt="Howo Truck">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="swiper-slide">
+      <div class="slide-wrapper d-flex align-items-center justify-content-between px-5">
+        <div class="slide-content">
+          <h2>HYUNDAI SANTA FE</h2>
+          <p>Stylish SUV ideal for family travel or city drives. Spacious interiors, smooth handling, and modern tech for a premium experience every time you drive.</p>
+          <p><strong>Rental Price:</strong> UGX 300,000/day</p>
+          <p><strong>Purchase Price:</strong> UGX 95,000,000</p>
+          <a href="contactus.html" class="btn btn-primary mt-3">Send Inquiry</a>
+        </div>
+        <div class="slide-image-wrapper position-relative">
+          <div class="img-blur"><img src="hyundai.png" alt="Hyundai Santa Fe"></div>
+          <img src="hyundai.png" alt="Hyundai Santa Fe">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="swiper-slide">
+      <div class="slide-wrapper d-flex align-items-center justify-content-between px-5">
+        <div class="slide-content">
+          <h2>RAV4 HYBRID</h2>
+          <p>Eco-friendly RAV4 Hybrid SUV with exceptional fuel efficiency. Perfect for long journeys or city commuting with comfort, style, and advanced safety features.</p>
+          <p><strong>Rental Price:</strong> UGX 280,000/day</p>
+          <p><strong>Purchase Price:</strong> UGX 90,000,000</p>
+          <a href="contactus.html" class="btn btn-primary mt-3">Send Inquiry</a>
+        </div>
+        <div class="slide-image-wrapper position-relative">
+          <div class="img-blur"><img src="Rava4 hybrid.png" alt="RAV4 Hybrid"></div>
+          <img src="Rava4 hybrid.png" alt="RAV4 Hybrid">
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="swiper-slide">
+      <div class="slide-wrapper d-flex align-items-center justify-content-between px-5">
+        <div class="slide-content">
+          <h2>TOYOTA HILUX</h2>
+          <p>Durable pickup truck for off-road and business use. Powerful engine, robust suspension, and advanced safety for any terrain.</p>
+          <p><strong>Rental Price:</strong> UGX 400,000/day</p>
+          <p><strong>Purchase Price:</strong> UGX 110,000,000</p>
+          <a href="contactus.html" class="btn btn-primary mt-3">Send Inquiry</a>
+        </div>
+        <div class="slide-image-wrapper position-relative">
+          <div class="img-blur"><img src="Toyota4by4.png" alt="Toyota Hilux"></div>
+          <img src="Toyota4by4.png" alt="Toyota Hilux">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DRIVEHUB PERFORMANCE TABLE — After Swiper        -->
+ 
+<section class="performance-section">
+  <div class="container text-center">
+
+    <div class="perf-section-badge">Our Track Record</div>
+    <h2 class="perf-section-title">DriveHub <span>Performance</span> Over The Years</h2>
+    <p class="perf-section-subtitle">Consistent growth driven by trust, quality vehicles, and exceptional service.</p>
+
+    <!-- Quick Stats -->
+    <div class="perf-stats-row">
+      <div class="perf-stat-card">
+        <div class="stat-number">500+</div>
+        <div class="stat-label">Cars Sold</div>
+      </div>
+      <div class="perf-stat-card">
+        <div class="stat-number">1,200+</div>
+        <div class="stat-label">Rentals Done</div>
+      </div>
+      <div class="perf-stat-card">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Satisfaction</div>
+      </div>
+      <div class="perf-stat-card">
+        <div class="stat-number">3+</div>
+        <div class="stat-label">Years Active</div>
+      </div>
+    </div>
+
+    <!-- Performance Table -->
+    <div class="perf-table-wrapper">
+      <table class="perf-table">
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th>Cars Sold</th>
+            <th>Cars Rented</th>
+            <th>Revenue (UGX)</th>
+            <th>Growth</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="year-badge"><span class="year-dot"></span>2024</span></td>
+            <td>120</td>
+            <td>380</td>
+            <td>85,000,000</td>
+            <td><span class="growth-up">12%</span></td>
+          </tr>
+          <tr>
+            <td><span class="year-badge"><span class="year-dot"></span>2025</span></td>
+            <td>175</td>
+            <td>490</td>
+            <td>130,000,000</td>
+            <td><span class="growth-up">24%</span></td>
+          </tr>
+          <tr>
+            <td><span class="year-badge"><span class="year-dot"></span>2026</span></td>
+            <td>210</td>
+            <td>560</td>
+            <td>185,000,000</td>
+            <td><span class="growth-up">31%</span></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>TOTAL</td>
+            <td>505</td>
+            <td>1,430</td>
+            <td>400,000,000</td>
+            <td><span class="growth-up">Steady Rise</span></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHO WE ARE -->
+<section class="container my-5 text-center">
+  <h3 class="mb-3">Who We Are</h3>
+  <p class="mx-auto" style="max-width:700px;">
+    DriveHub Motors is your trusted partner in car rentals, sales, and leasing. We deliver comfort, reliability, and value to every client.
+  </p>
+</section>
+
+<!-- MISSION / VISION / VALUES -->
+<section class="container my-5">
+  <div class="row text-center g-4">
+    <div class="col-md-4">
+      <i class="fas fa-bullseye fa-2x text-primary mb-2"></i>
+      <h5>Our Mission</h5>
+      <p>To provide top-quality vehicles with exceptional customer service and flexible rental options.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fas fa-eye fa-2x text-success mb-2"></i>
+      <h5>Our Vision</h5>
+      <p>To become the leading car rental and sales company in East Africa, trusted by thousands of clients.</p>
+    </div>
+    <div class="col-md-4">
+      <i class="fas fa-star fa-2x text-warning mb-2"></i>
+      <h5>Our Values</h5>
+      <p>Integrity, reliability, innovation, and customer satisfaction in every service we provide.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-4 pb-2">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5>DriveHub Motors</h5>
+        <p>We ensure the best experience in car rentals and purchases.</p>
+        <p>Email: ayebareramadhansalim@gmail.com<br>Phone: +256740655761</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a class="text-white" href="cars.html">Cars</a></li>
+          <li><a class="text-white" href="about.html">About</a></li>
+          <li><a class="text-white" href="services.html">Services</a></li>
+          <li><a class="text-white" href="contactus.html">Contact</a></li>
+          <li><a class="text-white" href="testimonials.html">Testimonials</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Follow Us</h5>
+        <p>
+          <a href="https://wa.me/256740655761" class="text-white me-2"><i class="fab fa-whatsapp fa-lg"></i></a>
+          <a href="https://www.instagram.com/iam_ramadhansalim/" class="text-white me-2"><i class="fab fa-instagram fa-lg"></i></a>
+          <a href="https://www.linkedin.com/in/ayebare-ramadhan-salim/" class="text-white me-2"><i class="fab fa-linkedin fa-lg"></i></a>
+          <a href="https://twitter.com/RamadhanAy38914" class="text-white"><i class="fab fa-x fa-lg"></i></a>
+        </p>
+      </div>
+    </div>
+    <p class="text-center mt-3 mb-0">Designed by Group Two Members.</p>
+    <p class="text-center mt-3 mb-0">&copy; 2026 DriveHub Motors. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
